@@ -6,7 +6,9 @@ SubShift 在浏览器本地批量移动 SRT 和 WebVTT 字幕的显示时间。�
 
 ## 快速使用
 
-1. 下载并解压源码，保持 `index.html`、`core.js` 和 `ui.js` 在同一个目录，双击打开 `index.html`。如果拿到的是单文件版，只需打开 `SubShift.html`。
+**[打开单文件版 SubShift.html](./dist/SubShift.html)**，点击 GitHub 文件页面右上角的下载图标，保存后用浏览器打开。
+
+1. 也可以下载并解压源码，保持 `index.html`、`core.js` 和 `ui.js` 在同一个目录，双击打开 `index.html`。
 2. 点击「试用示例」或选择自己的 `.srt` / `.vtt` 文件。每次换文件时，偏移量会归零。
 3. 如果文字比声音早出现 1.25 秒，输入 `1.25`。如果文字晚出现 0.5 秒，输入 `-0.5`。
 4. 核对预览，点击「下载调整后的字幕」，然后在播放器中载入新文件。原文件保持不变。
@@ -30,12 +32,12 @@ node core.test.js
 node build.mjs
 ```
 
-第一条命令测试时间码处理，第二条生成离线单文件版 `SubShift.html`。修改源文件后请重新构建。提交修复时，欢迎在 `core.test.js` 中增加回归测试。
+第一条命令测试时间码处理，第二条生成离线单文件版 `dist/SubShift.html`。修改源文件后请重新构建。提交修复时，欢迎在 `core.test.js` 中增加回归测试。
 
 报告问题时请附浏览器版本、输入偏移量、预期与实际结果，以及一两条可复现问题的虚构字幕。请勿公开私人视频文件或完整字幕。
 
 ## English
 
-Shift all SRT or WebVTT cues by a fixed offset in a local browser. Open `index.html` alongside both JavaScript files, or run `node build.mjs` and open the standalone `SubShift.html`. Select a file, enter seconds (positive delays, negative advances), preview the change, and download the UTF-8 copy. No network connection is required. The UI is in Simplified Chinese.
+Shift all SRT or WebVTT cues by a fixed offset in a local browser. Download [SubShift.html](./dist/SubShift.html) and open it locally, or open `index.html` alongside both JavaScript files. Select a file, enter seconds (positive delays, negative advances), preview the change, and download the UTF-8 copy. No network connection is required. The UI is in Simplified Chinese.
 
 [MIT License](LICENSE)
