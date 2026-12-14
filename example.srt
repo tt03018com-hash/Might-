@@ -1,0 +1,19 @@
+1
+00:00:01,200 --> 00:00:03,400
+听，雨停了。
+Listen. The rain has stopped.
+
+2
+00:00:04,050 --> 00:00:06,800
+我们走到车站要多久？
+How long is the walk to the station?
+
+3
+00:00:07,000 --> 00:00:09,050
+过了桥就到了。
+It's just across the bridge.
+
+4
+00:00:10,400 --> 00:00:13,500
+那我们还有时间买杯咖啡。
+Then we have time for coffee.
